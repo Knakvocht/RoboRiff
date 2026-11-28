@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Continued refinement of guitar transcription and playable lane arrangement.
+- Ongoing GUI and release packaging improvements.
+
 ## RoboRiff 0.1.0 — Initial public release
 
 ### Included

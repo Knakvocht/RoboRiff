@@ -6,6 +6,15 @@ audio file, detects guitar events, and exports a portable song folder with a
 
 Current release: **0.1.0**
 
+## Project status
+
+RoboRiff is under active development. The current release is a working
+prototype: Riley/GAPS provides strong guitar-event detection, while lane
+arrangement, chord interpretation, and final playability are still being
+refined with reference charts.
+
+Feedback, test songs, and reproducible comparison results are welcome.
+
 ## Features
 
 - Local Tkinter GUI with English labels
